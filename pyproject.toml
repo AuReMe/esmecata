@@ -8,7 +8,7 @@ dynamic = ["version"]
 authors = [{name = "AuReMe", email = "gem-aureme@inria.fr"}]
 readme = "README.md"
 description = "EsMeCaTa: Estimating Metabolic Capabilties from Taxonomy"
-license = {text = "GPL-3.0-or-later"}
+license = "GPL-3.0-or-later"
 
 dependencies = [
   'biopython',
